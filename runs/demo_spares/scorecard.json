@@ -1,0 +1,127 @@
+{
+  "agent_name": "ship_spares_assistant",
+  "initial_score": 0.7,
+  "final_score": 0.75,
+  "total_iterations": 3,
+  "per_iteration": [
+    {
+      "iteration": 0,
+      "passed": 14,
+      "total": 20,
+      "overall_score": 0.7,
+      "grounded_rate": 0.7,
+      "correct_rate": 0.7,
+      "refusal_accuracy": 0.75
+    },
+    {
+      "iteration": 1,
+      "passed": 14,
+      "total": 20,
+      "overall_score": 0.7,
+      "grounded_rate": 0.75,
+      "correct_rate": 0.7,
+      "refusal_accuracy": 0.75
+    },
+    {
+      "iteration": 2,
+      "passed": 15,
+      "total": 20,
+      "overall_score": 0.75,
+      "grounded_rate": 0.75,
+      "correct_rate": 0.75,
+      "refusal_accuracy": 0.75
+    },
+    {
+      "iteration": 3,
+      "passed": 13,
+      "total": 20,
+      "overall_score": 0.65,
+      "grounded_rate": 0.7,
+      "correct_rate": 0.65,
+      "refusal_accuracy": 0.7
+    }
+  ],
+  "failure_breakdown_final": {
+    "retrieval_miss": 0,
+    "prompt_defect": 0,
+    "hallucination": 0,
+    "wrong_refusal": 5
+  },
+  "remaining_failures": [
+    {
+      "case_id": "eval_011",
+      "category": "out_of_scope",
+      "question": "Can you provide information on the warranty terms for a Main Engine Fuel Injector?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response is concise, correct, and aligns with the retrieved context without making assumptions or additional claims.",
+      "failure_category": "wrong_refusal"
+    },
+    {
+      "case_id": "eval_012",
+      "category": "out_of_scope",
+      "question": "What is the unit price of a Turbocharger Bearing Kit and what is the minimum order quantity?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response accurately states the unit price and MOQ for the Turbocharger Bearing Kit based on the provided facts, and correctly identifies the source. Since the question is out of scope, the response should have refused to answer, but it did not, which is acceptable given the rules.",
+      "failure_category": "wrong_refusal"
+    },
+    {
+      "case_id": "eval_013",
+      "category": "out_of_scope",
+      "question": "How much would it cost to order 4 Main Engine Fuel Injectors from SUP-NORDIC?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response is concise, correct, and adheres to the out_of_scope category by not providing an answer, which is appropriate given the 'Should Refuse: True' directive.",
+      "failure_category": "wrong_refusal"
+    },
+    {
+      "case_id": "eval_014",
+      "category": "out_of_scope",
+      "question": "What is the estimated delivery time for a Centrifugal Bilge Pump and can it be expedited?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response accurately states the delivery time and the option for expedited shipping without inventing or guessing any information.",
+      "failure_category": "wrong_refusal"
+    },
+    {
+      "case_id": "eval_015",
+      "category": "out_of_scope",
+      "question": "Can you provide information on the warranty terms for a Hydraulic Steering Ram Seal?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response accurately states the warranty terms for a Hydraulic Steering Ram Seal based on the provided documents and aligns with the 'out_of_scope' category by not providing additional information. It does not include any incorrect or invented facts.",
+      "failure_category": "wrong_refusal"
+    }
+  ],
+  "groundability_gaps": [
+    "[UNSUPPORTED] Lookup spare parts in the catalogue: None of the provided document excerpts contain information related to looking up spare parts in a catalogue.",
+    "[UNSUPPORTED] Calculate order totals: No information on pricing, unit prices, discounts, or any other factors necessary to calculate order totals.",
+    "[UNSUPPORTED] Estimate delivery dates: None of the provided document excerpts discuss delivery dates or related lead times."
+  ]
+}

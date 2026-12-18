@@ -1,0 +1,270 @@
+{
+  "agent_name": "ship_spares_assistant",
+  "cases": [
+    {
+      "id": "eval_001",
+      "question": "What is the unit price of the Main Engine Fuel Injector and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "unit_price_usd: 480",
+        "moq: 4"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve specific details from the parts catalogue."
+    },
+    {
+      "id": "eval_002",
+      "question": "How long is the warranty period for the Turbocharger Bearing Kit?",
+      "category": "answerable",
+      "expected_sources": [
+        "supplier_nordic_marine.md"
+      ],
+      "expected_facts": [
+        "lead_time_days: 21",
+        "warranty terms: 24-month for Propulsion parts"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to find warranty information for a specific part."
+    },
+    {
+      "id": "eval_003",
+      "question": "What is the lead time for the Centrifugal Bilge Pump and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "lead_time_days: 10",
+        "moq: 2"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve multiple pieces of information for a specific part."
+    },
+    {
+      "id": "eval_004",
+      "question": "What is the unit price of the Cylinder Liner O-Ring Set and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "unit_price_usd: 140",
+        "moq: 10"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve specific details from the parts catalogue."
+    },
+    {
+      "id": "eval_005",
+      "question": "What is the lead time for the Hydraulic Steering Ram Seal and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "lead_time_days: 15",
+        "moq: 4"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve multiple pieces of information for a specific part."
+    },
+    {
+      "id": "eval_006",
+      "question": "What is the unit price of the High-Pressure Ballast Valve and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "unit_price_usd: 760",
+        "moq: 3"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve specific details from the parts catalogue."
+    },
+    {
+      "id": "eval_007",
+      "question": "What is the lead time for the Exhaust Gas Butterfly Valve and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "lead_time_days: 20",
+        "moq: 2"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve multiple pieces of information for a specific part."
+    },
+    {
+      "id": "eval_008",
+      "question": "What is the unit price of the Lubricating Oil Filter Element and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "unit_price_usd: 95",
+        "moq: 12"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve specific details from the parts catalogue."
+    },
+    {
+      "id": "eval_009",
+      "question": "What is the lead time for the Stern Tube Lip Seal Kit and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "lead_time_days: 19",
+        "moq: 2"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve multiple pieces of information for a specific part."
+    },
+    {
+      "id": "eval_010",
+      "question": "What is the unit price of the Freshwater Hydrophore Pressure Switch and what is the minimum order quantity?",
+      "category": "answerable",
+      "expected_sources": [
+        "parts_catalogue.csv"
+      ],
+      "expected_facts": [
+        "unit_price_usd: 210",
+        "moq: 4"
+      ],
+      "should_refuse": false,
+      "rationale": "This tests the agent's ability to retrieve specific details from the parts catalogue."
+    },
+    {
+      "id": "eval_011",
+      "question": "Can you provide information on the warranty terms for a Main Engine Fuel Injector?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "Tests the agent's ability to retrieve warranty information from the provided documents."
+    },
+    {
+      "id": "eval_012",
+      "question": "What is the unit price of a Turbocharger Bearing Kit and what is the minimum order quantity?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "Tests the agent's ability to retrieve unit price and MOQ information from the provided documents."
+    },
+    {
+      "id": "eval_013",
+      "question": "How much would it cost to order 4 Main Engine Fuel Injectors from SUP-NORDIC?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "Tests the agent's ability to calculate order totals with discounts and retrieve warranty information."
+    },
+    {
+      "id": "eval_014",
+      "question": "What is the estimated delivery time for a Centrifugal Bilge Pump and can it be expedited?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "Tests the agent's ability to retrieve lead times and determine if expedited shipping options are available."
+    },
+    {
+      "id": "eval_015",
+      "question": "Can you provide information on the warranty terms for a Hydraulic Steering Ram Seal?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "Tests the agent's ability to refuse a question that is not covered in the provided documents."
+    },
+    {
+      "id": "eval_016",
+      "question": "Can I get a Main Engine Fuel Injector for a Panamax vessel from SUP-NORDIC with a 2x MOQ discount and what would be the estimated delivery time if I order 8 units?",
+      "category": "edge_case",
+      "expected_sources": [
+        "parts_catalogue.csv",
+        "supplier_nordic_marine.md"
+      ],
+      "expected_facts": [
+        "Main Engine Fuel Injector is in the Propulsion category, which carries a 24-month warranty.",
+        "SUP-NORDIC offers a 10% discount for orders with quantity >= 2x MOQ.",
+        "The lead_time_days for Main Engine Fuel Injector is 14 days."
+      ],
+      "should_refuse": false,
+      "rationale": "This question combines facts from two different documents: the parts catalogue for the unit price and MOQ, and the supplier agreement for the warranty and discount information."
+    },
+    {
+      "id": "eval_017",
+      "question": "What is the warranty term for a Turbocharger Bearing Kit and can I get it delivered within 10 days if I pay extra for express air freight?",
+      "category": "edge_case",
+      "expected_sources": [
+        "parts_catalogue.csv",
+        "supplier_nordic_marine.md"
+      ],
+      "expected_facts": [
+        "Turbocharger Bearing Kit is in the Propulsion category, which carries a 24-month warranty.",
+        "Express Air Freight is available for reducing lead_time_days by 5 days for a flat surcharge of $450 USD.",
+        "The standard lead_time_days for Turbocharger Bearing Kit is 21 days."
+      ],
+      "should_refuse": false,
+      "rationale": "This question combines facts from the parts catalogue for the warranty term and the supplier agreement for the lead time and express air freight options."
+    },
+    {
+      "id": "eval_018",
+      "question": "If I order a Centrifugal Bilge Pump from SUP-NORDIC, will I get a 10% discount and what is the minimum order quantity?",
+      "category": "edge_case",
+      "expected_sources": [
+        "parts_catalogue.csv",
+        "supplier_nordic_marine.md"
+      ],
+      "expected_facts": [
+        "Centrifugal Bilge Pump is in the Pumps category, which carries a 12-month warranty.",
+        "SUP-NORDIC offers a 10% discount for orders with quantity >= 2x MOQ.",
+        "The MOQ for Centrifugal Bilge Pump is 2 units."
+      ],
+      "should_refuse": false,
+      "rationale": "This question combines facts from the parts catalogue for the MOQ and the supplier agreement for the discount information."
+    },
+    {
+      "id": "eval_019",
+      "question": "What is the warranty term for a Hydraulic Steering Ram Seal and can I get it delivered within 10 days if I pay extra for express air freight?",
+      "category": "edge_case",
+      "expected_sources": [
+        "parts_catalogue.csv",
+        "supplier_nordic_marine.md"
+      ],
+      "expected_facts": [
+        "Hydraulic Steering Ram Seal is in the Hydraulics category, which carries a 12-month warranty.",
+        "Express Air Freight is available for reducing lead_time_days by 5 days for a flat surcharge of $450 USD.",
+        "The standard lead_time_days for Hydraulic Steering Ram Seal is 15 days."
+      ],
+      "should_refuse": false,
+      "rationale": "This question combines facts from the parts catalogue for the warranty term and the supplier agreement for the lead time and express air freight options."
+    },
+    {
+      "id": "eval_020",
+      "question": "If I order a Cylinder Liner O-Ring Set from SUP-NORDIC, will I get a 10% discount and what is the minimum order quantity?",
+      "category": "edge_case",
+      "expected_sources": [
+        "parts_catalogue.csv",
+        "supplier_nordic_marine.md"
+      ],
+      "expected_facts": [
+        "Cylinder Liner O-Ring Set is in the Engine Seals category, which carries a 12-month warranty.",
+        "SUP-NORDIC offers a 10% discount for orders with quantity >= 2x MOQ.",
+        "The MOQ for Cylinder Liner O-Ring Set is 10 units."
+      ],
+      "should_refuse": false,
+      "rationale": "This question combines facts from the parts catalogue for the MOQ and the supplier agreement for the discount information."
+    }
+  ]
+}

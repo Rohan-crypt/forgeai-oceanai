@@ -1,0 +1,16 @@
+part_id,part_name,category,vessel_class,supplier_id,unit_price_usd,moq,lead_time_days,stock_status
+SP-101,Main Engine Fuel Injector,Propulsion,Panamax,SUP-NORDIC,480,4,14,In Stock
+SP-102,Turbocharger Bearing Kit,Propulsion,Capesize,SUP-NORDIC,1250,2,21,In Stock
+SP-103,Centrifugal Bilge Pump,Pumps,Aframax,SUP-NORDIC,890,2,10,In Stock
+SP-104,Sea Water Cooling Impeller,Pumps,Panamax,SUP-NORDIC,195,5,7,Low Stock
+SP-105,Cylinder Liner O-Ring Set,Engine Seals,VLCC,SUP-NORDIC,140,10,12,In Stock
+SP-106,Hydraulic Steering Ram Seal,Hydraulics,Panamax,SUP-NORDIC,320,4,15,In Stock
+SP-107,Aux Generator AVR Module,Electrical,Aframax,SUP-NORDIC,640,1,18,Backorder
+SP-201,High-Pressure Ballast Valve,Valves,Capesize,SUP-PACIFIC,760,3,16,In Stock
+SP-202,Exhaust Gas Butterfly Valve,Valves,VLCC,SUP-PACIFIC,1120,2,20,In Stock
+SP-203,Fuel Oil Check Valve 80mm,Valves,Panamax,SUP-PACIFIC,285,5,9,In Stock
+SP-204,Mechanical Shaft Seal 110mm,Seals,Aframax,SUP-PACIFIC,540,2,14,In Stock
+SP-205,Boiler Safety Relief Valve,Valves,VLCC,SUP-PACIFIC,1480,1,25,Low Stock
+SP-206,Lubricating Oil Filter Element,Filtration,Panamax,SUP-PACIFIC,95,12,5,In Stock
+SP-207,Stern Tube Lip Seal Kit,Seals,Capesize,SUP-PACIFIC,910,2,19,In Stock
+SP-208,Freshwater Hydrophore Pressure Switch,Controls,Aframax,SUP-PACIFIC,210,4,11,In Stock

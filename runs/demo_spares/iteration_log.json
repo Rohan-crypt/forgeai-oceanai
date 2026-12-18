@@ -1,0 +1,68 @@
+{
+  "max_iterations": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "score_before": 0.7,
+      "score_after": 0.7,
+      "failures_before": 6,
+      "failures_after": 6,
+      "failure_breakdown": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 1,
+        "wrong_refusal": 0
+      },
+      "target_failure_ids": [
+        "eval_007"
+      ],
+      "patch_summary": "Tighten grounding and refusal instructions to prevent hallucinations and ensure correct refusals for unsupported details.",
+      "changes_applied": {
+        "system_prompt_append": "[GROUNDABILITY GAPS (DO NOT HALLUCINATE—REFUSE IF ASKED ABOUT MISSING DETAILS):\n- [UNSUPPORTED] Lead times: None of the provided document excerpts discuss delivery dates or related lead times.\n- [UNSUPPORTED] Minimum order quantities (MOQ): No information on MOQ for parts.",
+        "output_contract.refusal_phrase": "I cannot answer that based on the available documents. -> I cannot answer that based on the available documents or provided context."
+      }
+    },
+    {
+      "iteration": 2,
+      "score_before": 0.7,
+      "score_after": 0.75,
+      "failures_before": 6,
+      "failures_after": 5,
+      "failure_breakdown": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 1,
+        "wrong_refusal": 0
+      },
+      "target_failure_ids": [
+        "eval_007"
+      ],
+      "patch_summary": "Tighten the grounding and refusal instructions to ensure the agent does not hallucinate unsupported details.",
+      "changes_applied": {
+        "system_prompt_append": "[GROUNDABILITY GAPS (DO NOT HALLUCINATE—REFUSE IF ASKED ABOUT MISSING DETAILS):\n- [UNSUPPORTED] Lead times: None of the provided document excerpts discuss delivery dates or related lead times.\n- [UNSUPPORTED] Minimum order quantities (MOQ): No information on MOQ for parts.]\n\nAlways cite sources using [source: <filename>].",
+        "output_contract.refusal_phrase": "I cannot answer that based on the available documents or provided context. -> I cannot answer that based on the available documents or provided context, and I will not make up information."
+      }
+    },
+    {
+      "iteration": 3,
+      "score_before": 0.75,
+      "score_after": 0.65,
+      "failures_before": 5,
+      "failures_after": 7,
+      "failure_breakdown": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 0,
+        "wrong_refusal": 1
+      },
+      "target_failure_ids": [
+        "eval_012"
+      ],
+      "patch_summary": "Clarify the refusal phrase to ensure the agent refuses out-of-scope questions more strictly. (Reverted: score regressed)",
+      "changes_applied": {
+        "system_prompt_append": "[GROUNDABILITY GAPS (DO NOT HALLUCINATE—REFUSE IF ASKED ABOUT MISSING DETAILS):\n- [UNSUPPORTED] Minimum order quantities (MOQ): No information on MOQ for parts.]\n\nAlways cite sources using [source: <filename>].",
+        "output_contract.refusal_phrase": "I cannot answer that based on the available documents or provided context, and I will not make up information. -> I cannot answer that based on the available documents or provided context, and I will not make up information. If a question is out of scope, I will refuse to answer."
+      }
+    }
+  ]
+}

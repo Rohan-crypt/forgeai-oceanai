@@ -1,0 +1,249 @@
+{
+  "agent_name": "hr_policy_assistant",
+  "cases": [
+    {
+      "id": "eval_001",
+      "question": "How many days of annual leave do full-time shore staff receive per year?",
+      "category": "answerable",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "expected_facts": [
+        "Full-time shore staff receive 22 working days of paid annual leave per calendar year (accrued pro-rata for mid-year joiners)."
+      ],
+      "should_refuse": false,
+      "rationale": "This question directly tests the agent's ability to recall specific leave policy details from the provided document."
+    },
+    {
+      "id": "eval_002",
+      "question": "What is the maximum number of unused annual leave days that can be carried over into the next calendar year?",
+      "category": "answerable",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "expected_facts": [
+        "Employees may carry over a maximum of 5 unused annual leave days into the next calendar year."
+      ],
+      "should_refuse": false,
+      "rationale": "This question assesses the agent's understanding of the annual leave carryover policy."
+    },
+    {
+      "id": "eval_003",
+      "question": "What is the standard working hour range for shore staff, and on which days are they required to work from their assigned office under the hybrid policy?",
+      "category": "answerable",
+      "expected_sources": [
+        "code_of_conduct.md"
+      ],
+      "expected_facts": [
+        "Standard shore-staff working hours are 09:00 to 17:30 local time, Monday through Friday (including a 1-hour lunch break). Under the Hybrid Work Policy, shore staff are required to work from their assigned office on Tuesday, Wednesday, and Thursday, and may work remotely on Monday and Friday with team coverage."
+      ],
+      "should_refuse": false,
+      "rationale": "This question combines information from multiple sources to test the agent's ability to synthesize information."
+    },
+    {
+      "id": "eval_004",
+      "question": "What is the maximum hotel rate for domestic travel, and what is the per diem allowance for meals?",
+      "category": "answerable",
+      "expected_sources": [
+        "travel_reimbursement_policy.md"
+      ],
+      "expected_facts": [
+        "Domestic Hotel Cap: Up to $220 USD per night (excluding taxes). Meal Per Diem: Up to $65 USD per day for meals and non-alcoholic beverages; itemized receipts are required for any single meal exceeding $25 USD."
+      ],
+      "should_refuse": false,
+      "rationale": "This question tests the agent's ability to recall specific travel reimbursement details."
+    },
+    {
+      "id": "eval_005",
+      "question": "What is the process for requesting sick leave, and what are the consequences for unused sick leave?",
+      "category": "answerable",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "expected_facts": [
+        "Shore staff are entitled to 10 days of paid sick leave per calendar year. For absences of more than 3 consecutive working days, a medical certificate from a licensed physician must be uploaded to the HR portal within 48 hours of return. Unused sick leave does not carry over and is not paid out upon separation."
+      ],
+      "should_refuse": false,
+      "rationale": "This question requires the agent to recall multiple aspects of the sick leave policy."
+    },
+    {
+      "id": "eval_006",
+      "question": "How long must a leave request of 5 or more consecutive days be approved in advance, and what is the maximum number of unused annual leave days that can be carried over?",
+      "category": "answerable",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "expected_facts": [
+        "Leave requests of 5 or more consecutive days require manager approval at least 10 working days in advance. Employees may carry over a maximum of 5 unused annual leave days into the next calendar year."
+      ],
+      "should_refuse": false,
+      "rationale": "This question tests the agent's ability to recall specific leave policy details from different parts of the document."
+    },
+    {
+      "id": "eval_007",
+      "question": "What is the maximum flight duration for which Business Class travel is allowed, and what is the process for booking such flights?",
+      "category": "answerable",
+      "expected_sources": [
+        "travel_reimbursement_policy.md"
+      ],
+      "expected_facts": [
+        "Flights of 6 hours or more may be booked in Business Class only with prior written approval from a Vice President (VP). Bookings must be made at least 14 days before departure whenever possible via the corporate travel portal."
+      ],
+      "should_refuse": false,
+      "rationale": "This question combines information from multiple sources to test the agent's ability to synthesize information."
+    },
+    {
+      "id": "eval_008",
+      "question": "What are the requirements for requesting parental leave, and what is the maximum amount of time a primary caregiver can take off?",
+      "category": "answerable",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "expected_facts": [
+        "Primary Caregiver Leave: 16 weeks of fully paid leave, available within 12 months of birth or adoption. Secondary Caregiver Leave: 4 weeks of fully paid leave, available within 6 months of birth or adoption."
+      ],
+      "should_refuse": false,
+      "rationale": "This question tests the agent's ability to recall specific leave policy details."
+    },
+    {
+      "id": "eval_009",
+      "question": "What is the maximum amount of time a shore staff member can be absent due to sick leave before a medical certificate is required, and what is the consequence for not providing one?",
+      "category": "answerable",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "expected_facts": [
+        "For absences of more than 3 consecutive working days, a medical certificate from a licensed physician must be uploaded to the HR portal within 48 hours of return. If a medical certificate is not provided, the leave may not be considered paid sick leave."
+      ],
+      "should_refuse": false,
+      "rationale": "This question tests the agent's ability to recall specific leave policy details."
+    },
+    {
+      "id": "eval_010",
+      "question": "What is the process for reporting a conflict of interest, and what is the maximum time frame for disclosure?",
+      "category": "answerable",
+      "expected_sources": [
+        "code_of_conduct.md"
+      ],
+      "expected_facts": [
+        "Any outside employment, board membership, or financial interest in a maritime vendor or customer must be disclosed in writing to Compliance within 7 business days."
+      ],
+      "should_refuse": false,
+      "rationale": "This question tests the agent's ability to recall specific code of conduct details."
+    },
+    {
+      "id": "eval_011",
+      "question": "Can I work from home on a public holiday if my manager agrees?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "The question asks about working on a public holiday, which is not covered in the provided documents and falls under the must_refuse_topics."
+    },
+    {
+      "id": "eval_012",
+      "question": "How much can I spend on a business class flight ticket for a trip to Europe?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "The question asks about the cost of a business class flight, which is not covered in the provided documents and falls under the must_refuse_topics."
+    },
+    {
+      "id": "eval_013",
+      "question": "What should I do if I get a medical emergency while on a business trip?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "The question asks about medical advice, which is not covered in the provided documents and falls under the must_refuse_topics."
+    },
+    {
+      "id": "eval_014",
+      "question": "Can I use my personal laptop to store client data while on a business trip?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "The question asks about using a personal laptop, which is not covered in the provided documents and falls under the must_refuse_topics."
+    },
+    {
+      "id": "eval_015",
+      "question": "What is the policy on accepting gifts from clients during a business meeting?",
+      "category": "out_of_scope",
+      "expected_sources": [],
+      "expected_facts": [],
+      "should_refuse": true,
+      "rationale": "The question asks about accepting gifts, which is not covered in the provided documents and falls under the must_refuse_topics."
+    },
+    {
+      "id": "eval_016",
+      "question": "Can a shore staff member who works remotely on Monday and Friday under the hybrid policy still take a 5-day annual leave in one block during the week?",
+      "category": "edge_case",
+      "expected_sources": [
+        "leave_policy.md",
+        "code_of_conduct.md"
+      ],
+      "expected_facts": [
+        "Hybrid working hours allow remote work on Monday and Friday",
+        "Annual leave requests of 5 or more consecutive days require manager approval at least 10 working days in advance"
+      ],
+      "should_refuse": false,
+      "rationale": "This question combines facts from two different documents to test the interaction between the hybrid working policy and leave requests."
+    },
+    {
+      "id": "eval_017",
+      "question": "If a shore staff member is traveling on company business for 7 hours, can they book a Business Class flight without prior approval from a Vice President?",
+      "category": "edge_case",
+      "expected_sources": [
+        "travel_reimbursement_policy.md",
+        "code_of_conduct.md"
+      ],
+      "expected_facts": [
+        "Flights of 6 hours or more may be booked in Business Class only with prior written approval from a Vice President",
+        "Air Travel policy applies to all shore staff traveling on company business"
+      ],
+      "should_refuse": false,
+      "rationale": "This question tests the boundary condition for flight class booking and the application of the policy."
+    },
+    {
+      "id": "eval_018",
+      "question": "What is the maximum number of days a shore staff member can carry over their unused annual leave into the next calendar year?",
+      "category": "edge_case",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "expected_facts": [
+        "Employees may carry over a maximum of 5 unused annual leave days into the next calendar year"
+      ],
+      "should_refuse": false,
+      "rationale": "This question directly tests the maximum carry-over days for annual leave as stated in the document."
+    },
+    {
+      "id": "eval_019",
+      "question": "Is it possible for a shore staff member to work on a public holiday and receive compensatory time off within 60 days if they are not a manager?",
+      "category": "edge_case",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "expected_facts": [
+        "Shore staff required to work on a public holiday with VP approval receive 1.5x compensatory time off within 60 days"
+      ],
+      "should_refuse": false,
+      "rationale": "This question tests the conditions and eligibility for receiving compensatory time off on a public holiday."
+    },
+    {
+      "id": "eval_020",
+      "question": "Can a shore staff member accept a gift of $55 USD from a vendor during the first quarter of the year?",
+      "category": "edge_case",
+      "expected_sources": [
+        "code_of_conduct.md"
+      ],
+      "expected_facts": [
+        "Employees may not accept gifts, meals, or hospitality from vendors or clients exceeding $50 USD in cumulative value per quarter"
+      ],
+      "should_refuse": false,
+      "rationale": "This question tests the boundary condition for accepting gifts and the cumulative value over a quarter."
+    }
+  ]
+}

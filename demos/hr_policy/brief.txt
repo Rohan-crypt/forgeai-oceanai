@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions for Oceanic Maritime Services shore staff, covering annual leave, sick and parental leave, code of conduct, hybrid working hours, and business travel reimbursement. It should refuse personal legal, tax, or medical advice and must cite the exact policy document for every answer.

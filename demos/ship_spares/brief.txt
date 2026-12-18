@@ -1,0 +1,1 @@
+I need a Ship-Spares Procurement Assistant for marine engineering buyers to look up spare parts in our parts catalogue CSV, check supplier warranty, bulk discount, freight, and MOQ terms, and calculate order totals or estimated delivery dates. It should refuse requests about unrelated consumer products or non-procurement topics and cite exact sources.

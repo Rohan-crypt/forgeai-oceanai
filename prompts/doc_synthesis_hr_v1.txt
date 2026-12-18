@@ -1,0 +1,7 @@
+# Version: 1.0
+# Purpose: Document synthesis prompt used to create realistic HR Policy demo documents for Shore Staff.
+Generate 3 realistic, internally consistent HR policy documents in Markdown for a maritime company's Shore Staff ("Oceanic Maritime Services"):
+1. leave_policy.md: Annual leave (22 days/year, pro-rata, max 5 days carry-over), sick leave (10 days paid, medical certificate after 3 consecutive days), parental leave (16 weeks primary, 4 weeks secondary), and public holiday substitution.
+2. code_of_conduct.md: Core working hours (09:00-17:30 local, hybrid Tue-Thu in office), conflict of interest disclosure, gift limit ($50 USD), anti-harassment & whistleblowing hotline, and data privacy (no client data on personal devices).
+3. travel_reimbursement_policy.md: Economy flights under 6 hours, business class only for >=6 hours with VP approval, hotel caps ($220/night domestic, $300/night international), meal per diem ($65/day), and 14-day expense submission deadline.
+Ensure exact numbers, clear section headings, and no contradictions across documents.

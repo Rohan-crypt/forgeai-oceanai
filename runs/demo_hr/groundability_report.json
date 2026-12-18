@@ -1,0 +1,55 @@
+{
+  "overall_status": "fully_grounded",
+  "topics": [
+    {
+      "topic": "annual_leave",
+      "status": "supported",
+      "citations": [
+        "leave_policy.md"
+      ],
+      "evidence_summary": "The document 'leave_policy.md' provides detailed information about annual leave, including the number of days, accrual, carry-over, and usage rules.",
+      "missing_gaps": []
+    },
+    {
+      "topic": "sick_and_parental_leave",
+      "status": "supported",
+      "citations": [
+        "leave_policy.md"
+      ],
+      "evidence_summary": "The documents provide clear information on sick leave (10 days of paid leave per year with a requirement for a medical certificate for absences over 3 consecutive working days) and parental leave (16 weeks of fully paid leave for primary caregivers and 4 weeks for secondary caregivers).",
+      "missing_gaps": []
+    },
+    {
+      "topic": "code_of_conduct",
+      "status": "supported",
+      "citations": [
+        "code_of_conduct.md"
+      ],
+      "evidence_summary": "The documents contain detailed information about the Shore Staff Code of Conduct, including core working hours, hybrid work policy, conflict of interest and gifts, parental leave, and data privacy and security policies.",
+      "missing_gaps": []
+    },
+    {
+      "topic": "hybrid_working_hours",
+      "status": "supported",
+      "citations": [
+        "code_of_conduct.md"
+      ],
+      "evidence_summary": "The document mentions a hybrid work policy where shore staff are required to work from their assigned office on Tuesday, Wednesday, and Thursday, and may work remotely on Monday and Friday with team coverage.",
+      "missing_gaps": []
+    },
+    {
+      "topic": "business_travel_reimbursement",
+      "status": "supported",
+      "citations": [
+        "travel_reimbursement_policy.md",
+        "travel_reimbursement_policy.md",
+        "travel_reimbursement_policy.md",
+        "travel_reimbursement_policy.md",
+        "travel_reimbursement_policy.md"
+      ],
+      "evidence_summary": "The documents provide clear rules for air travel, ground transport, accommodation, meals, and submission deadlines for business travel reimbursement.",
+      "missing_gaps": []
+    }
+  ],
+  "warnings": []
+}

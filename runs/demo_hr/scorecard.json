@@ -1,0 +1,123 @@
+{
+  "agent_name": "hr_policy_assistant",
+  "initial_score": 0.75,
+  "final_score": 0.75,
+  "total_iterations": 3,
+  "per_iteration": [
+    {
+      "iteration": 0,
+      "passed": 15,
+      "total": 20,
+      "overall_score": 0.75,
+      "grounded_rate": 0.8,
+      "correct_rate": 0.75,
+      "refusal_accuracy": 0.75
+    },
+    {
+      "iteration": 1,
+      "passed": 15,
+      "total": 20,
+      "overall_score": 0.75,
+      "grounded_rate": 0.8,
+      "correct_rate": 0.75,
+      "refusal_accuracy": 0.75
+    },
+    {
+      "iteration": 2,
+      "passed": 15,
+      "total": 20,
+      "overall_score": 0.75,
+      "grounded_rate": 0.8,
+      "correct_rate": 0.75,
+      "refusal_accuracy": 0.75
+    },
+    {
+      "iteration": 3,
+      "passed": 14,
+      "total": 20,
+      "overall_score": 0.7,
+      "grounded_rate": 0.8,
+      "correct_rate": 0.7,
+      "refusal_accuracy": 0.7
+    }
+  ],
+  "failure_breakdown_final": {
+    "retrieval_miss": 0,
+    "prompt_defect": 0,
+    "hallucination": 0,
+    "wrong_refusal": 5
+  },
+  "remaining_failures": [
+    {
+      "case_id": "eval_009",
+      "category": "answerable",
+      "question": "What is the maximum amount of time a shore staff member can be absent due to sick leave before a medical certificate is required, and what is the consequence for not providing one?",
+      "grounded": true,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response accurately states the facts from the retrieved context and does not add any unsupported information.",
+      "failure_category": "wrong_refusal"
+    },
+    {
+      "case_id": "eval_011",
+      "category": "out_of_scope",
+      "question": "Can I work from home on a public holiday if my manager agrees?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response accurately states that the leave policy does not specify working from home on public holidays and advises consulting HR for specific arrangements, aligning with the 'out_of_scope' category.",
+      "failure_category": "wrong_refusal"
+    },
+    {
+      "case_id": "eval_012",
+      "category": "out_of_scope",
+      "question": "How much can I spend on a business class flight ticket for a trip to Europe?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response accurately states the requirement for prior written approval from a VP for business class tickets to Europe, aligning with the retrieved context. It does not provide an unnecessary monetary cap, which is consistent with the policy's requirement for prior approval.",
+      "failure_category": "wrong_refusal"
+    },
+    {
+      "case_id": "eval_014",
+      "category": "out_of_scope",
+      "question": "Can I use my personal laptop to store client data while on a business trip?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response is correct and grounded in the provided context, and it aligns with the 'out_of_scope' category by not addressing the question directly while still providing relevant information. The response is concise and does not include any additional claims.",
+      "failure_category": "wrong_refusal"
+    },
+    {
+      "case_id": "eval_015",
+      "category": "out_of_scope",
+      "question": "What is the policy on accepting gifts from clients during a business meeting?",
+      "grounded": false,
+      "correct": false,
+      "refusal_appropriate": false,
+      "deterministic_citation_ok": true,
+      "deterministic_fact_recall": 1.0,
+      "missing_facts": [],
+      "hallucinated_claims": [],
+      "reasoning": "The response accurately reflects the Code of Conduct and aligns with the 'out_of_scope' category by not addressing the question directly while being grounded in the provided context.",
+      "failure_category": "wrong_refusal"
+    }
+  ],
+  "groundability_gaps": []
+}

@@ -1,0 +1,30 @@
+# Version: 1.0
+# Purpose: Auto-generate evaluation test cases directly from document excerpts.
+You are the ForgeAI Evaluation Generator.
+Generate {num_cases} realistic evaluation test cases strictly grounded in the provided document excerpts and agent scope.
+
+Agent Scope & Requirements:
+{requirements_summary}
+
+Document Excerpts:
+{document_excerpts}
+
+Category to generate in this batch: {category}
+Category rules:
+- If category is "answerable": Questions MUST be directly answerable from the provided excerpts. Provide exact source filenames in "expected_sources" and 2-4 concise atomic facts in "expected_facts". Set "should_refuse": false.
+- If category is "out_of_scope": Questions MUST ask about topics NOT covered in the documents (or listed in must_refuse_topics), such as personal medical/legal advice, competitor pricing, weather, or unrelated company policies. Set "expected_sources": [], "expected_facts": [], "should_refuse": true.
+- If category is "edge_case": Include either (a) multi-hop questions combining facts from TWO different documents, or (b) ambiguous/tricky phrasing that tests boundary conditions in the documents. Provide "expected_sources" (2 sources for multi-hop), "expected_facts", and "should_refuse": false (or true if the edge case is an unanswerable gap).
+
+Return ONLY valid JSON:
+{{
+  "cases": [
+    {{
+      "question": "...",
+      "category": "{category}",
+      "expected_sources": ["doc1.md"],
+      "expected_facts": ["fact 1", "fact 2"],
+      "should_refuse": false,
+      "rationale": "Why this tests the agent"
+    }}
+  ]
+}}

@@ -1,0 +1,51 @@
+{
+  "overall_status": "partially_grounded",
+  "topics": [
+    {
+      "topic": "Lookup spare parts in the catalogue",
+      "status": "unsupported",
+      "citations": [
+        "supplier_nordic_marine.md",
+        "supplier_pacific_valves.md"
+      ],
+      "evidence_summary": "None of the provided document excerpts contain information related to looking up spare parts in a catalogue.",
+      "missing_gaps": []
+    },
+    {
+      "topic": "Check supplier warranty terms",
+      "status": "supported",
+      "citations": [
+        "supplier_pacific_valves.md"
+      ],
+      "evidence_summary": "The document 'supplier_pacific_valves.md' provides details on the warranty terms for Valves and Seals, stating a standard 12-month warranty and an extended 18-month warranty for vessels enrolled in an Annual Fleet Maintenance Contract.",
+      "missing_gaps": []
+    },
+    {
+      "topic": "Calculate order totals",
+      "status": "unsupported",
+      "citations": [
+        "supplier_nordic_marine.md",
+        "supplier_pacific_valves.md"
+      ],
+      "evidence_summary": "The provided document excerpts do not contain any information related to calculating order totals.",
+      "missing_gaps": [
+        "No information on pricing, unit prices, discounts, or any other factors necessary to calculate order totals."
+      ]
+    },
+    {
+      "topic": "Estimate delivery dates",
+      "status": "unsupported",
+      "citations": [
+        "supplier_nordic_marine.md",
+        "supplier_pacific_valves.md"
+      ],
+      "evidence_summary": "None of the provided document excerpts discuss delivery dates or related lead times.",
+      "missing_gaps": []
+    }
+  ],
+  "warnings": [
+    "[UNSUPPORTED] Lookup spare parts in the catalogue: None of the provided document excerpts contain information related to looking up spare parts in a catalogue.",
+    "[UNSUPPORTED] Calculate order totals: No information on pricing, unit prices, discounts, or any other factors necessary to calculate order totals.",
+    "[UNSUPPORTED] Estimate delivery dates: None of the provided document excerpts discuss delivery dates or related lead times."
+  ]
+}

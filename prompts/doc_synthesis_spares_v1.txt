@@ -1,0 +1,7 @@
+# Version: 1.0
+# Purpose: Document synthesis prompt used to create realistic Ship-Spares Procurement demo dataset.
+Generate a realistic Ship-Spares Procurement dataset for marine engineering buyers:
+1. parts_catalogue.csv: 15 marine spare parts with columns: part_id, part_name, category, vessel_class, supplier_id, unit_price_usd, moq, lead_time_days, stock_status.
+2. supplier_nordic_marine.md: Supplier terms for SUP-NORDIC (Nordic Marine Engineering): 24-month warranty on propulsion/pump parts, 10% bulk discount for orders >= 2x MOQ, express air freight option (-5 lead days at +$450 flat fee), payment terms Net 45.
+3. supplier_pacific_valves.md: Supplier terms for SUP-PACIFIC (Pacific Valve & Seal Co.): 12-month standard warranty (18 months for certified annual contracts), strict MOQ enforcement, standard sea freight included for orders >= $5,000, cancellation fee 15% after PO confirmation.
+Ensure part_ids, supplier_ids, MOQs, and prices are 100% consistent between the CSV and Markdown docs.
