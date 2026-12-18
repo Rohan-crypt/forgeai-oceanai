@@ -59,7 +59,7 @@ forgeai/
 ### 1. Create Environment & Install
 Using `uv` (Python 3.11+):
 ```powershell
-uv venv --python 3.14 .venv
+uv venv --python 3.11 .venv
 uv pip install --python .venv/Scripts/python.exe -e ".[dev]"
 ```
 
